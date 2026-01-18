@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de produits-Projet IA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>Ma Galerie</h1>
+        <button id="theme-toggle" class="btn">Changer le mode</button>
+    </nav>
+    
+    <main class="gallery">
+        <div class="card">
+            <div class="img-container"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3>Smartphone Pro</h3>
+            <p>le future entre vos mains</p>
+            <button class="buy-btn">Acheter</button>
+
+        </div>
+
+        <div class="card">
+            <div class="img-container"><i class="fa-solid fa-headphones"></i></div>
+            <h3>Casque Audio</h3>
+            <p>un son pur, sans compromis</p>
+            <button class="buy-btn">Acheter</button>
+
+        </div>
+
+        <div class="card">
+            <div class="img-container"><i class="fa-solid fa-stopwatch-20"></i></div>
+            <h3>montre connecté</h3>
+            <p>garder le rythme au poignet</p>
+            <button class="buy-btn">Acheter</button>
+
+            </div>
+            </main>
+            
+            <script>
+                const themeToggle = document.getElementById('theme-toggle');
+                const html = document.documentElement;
+
+                themeToggle.addEventListener('click',() => {
+                    const currentTheme =html.getAttribute('data-theme');
+                    if(currentTheme==='light'||! currentTheme) {
+                        html.setAttribute('data-theme','dark');
+                        themeToggle.innerHTML ='Mode clair';
+
+                    }else{
+                        html.setAttribute('data-theme','light');
+                        themeToggle.innerHTML ='Mode sombre';
+                    };
+                });
+
+            </script>
+
+    
+</body>
+</html>
